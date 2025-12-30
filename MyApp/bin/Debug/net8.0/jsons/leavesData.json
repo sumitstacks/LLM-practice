@@ -1,0 +1,120 @@
+[
+  {
+    "empId": 201,
+    "name": "Sumit Rawat",
+    "totalLeaves": 24,
+    "leavesTaken": 6,
+    "balanceLeaves": 18,
+    "leaveDates": [
+      "2025-01-05",
+      "2025-01-06",
+      "2025-03-15",
+      "2025-03-16",
+      "2025-06-10",
+      "2025-06-11"
+    ]
+  },
+  {
+    "empId": 202,
+    "name": "Anita Singh",
+    "totalLeaves": 24,
+    "leavesTaken": 4,
+    "balanceLeaves": 20,
+    "leaveDates": [
+      "2025-02-20",
+      "2025-02-21",
+      "2025-04-08",
+      "2025-04-09"
+    ]
+  },
+  {
+    "empId": 203,
+    "name": "Rahul Verma",
+    "totalLeaves": 24,
+    "leavesTaken": 9,
+    "balanceLeaves": 15,
+    "leaveDates": [
+      "2025-01-10",
+      "2025-01-11",
+      "2025-01-12",
+      "2025-05-03",
+      "2025-05-04",
+      "2025-07-18",
+      "2025-07-19",
+      "2025-07-20",
+      "2025-07-21"
+    ]
+  },
+  {
+    "empId": 204,
+    "name": "Neha Gupta",
+    "totalLeaves": 24,
+    "leavesTaken": 3,
+    "balanceLeaves": 21,
+    "leaveDates": [
+      "2025-02-05",
+      "2025-02-06",
+      "2025-08-14"
+    ]
+  },
+  {
+    "empId": 205,
+    "name": "Vikas Malhotra",
+    "totalLeaves": 24,
+    "leavesTaken": 7,
+    "balanceLeaves": 17,
+    "leaveDates": [
+      "2025-01-25",
+      "2025-01-26",
+      "2025-03-10",
+      "2025-03-11",
+      "2025-09-02",
+      "2025-09-03",
+      "2025-09-04"
+    ]
+  },
+  {
+    "empId": 206,
+    "name": "Pooja Nair",
+    "totalLeaves": 24,
+    "leavesTaken": 5,
+    "balanceLeaves": 19,
+    "leaveDates": [
+      "2025-04-15",
+      "2025-04-16",
+      "2025-06-20",
+      "2025-06-21",
+      "2025-12-01"
+    ]
+  },
+  {
+    "empId": 207,
+    "name": "Arjun Mehta",
+    "totalLeaves": 24,
+    "leavesTaken": 10,
+    "balanceLeaves": 14,
+    "leaveDates": [
+      "2025-01-02",
+      "2025-01-03",
+      "2025-01-04",
+      "2025-02-18",
+      "2025-02-19",
+      "2025-05-10",
+      "2025-05-11",
+      "2025-10-22",
+      "2025-10-23",
+      "2025-10-24"
+    ]
+  },
+  {
+    "empId": 208,
+    "name": "Kavita Joshi",
+    "totalLeaves": 24,
+    "leavesTaken": 2,
+    "balanceLeaves": 22,
+    "leaveDates": [
+      "2025-07-01",
+      "2025-07-02"
+    ]
+  }
+]

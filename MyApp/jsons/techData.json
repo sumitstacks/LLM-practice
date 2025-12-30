@@ -1,0 +1,57 @@
+[
+  {
+    "id": "tech-dotnet",
+    "title": "C# / .NET",
+    "content": "C# and .NET development includes object-oriented programming concepts, .NET Core, ASP.NET Core Web APIs, Entity Framework, LINQ, and dependency injection for building scalable backend applications."
+  },
+  {
+    "id": "tech-python",
+    "title": "Python",
+    "content": "Python development covers core language fundamentals, object-oriented programming, FastAPI and Flask for APIs, Pandas and NumPy for data processing, and asynchronous programming."
+  },
+  {
+    "id": "tech-java",
+    "title": "Java",
+    "content": "Java technology focuses on core Java concepts, object-oriented programming, Spring Boot for REST APIs, Hibernate ORM, and microservices-based application development."
+  },
+  {
+    "id": "tech-javascript",
+    "title": "JavaScript",
+    "content": "JavaScript skills include ES6+ features, closures, promises, async and await, and DOM manipulation for interactive web applications."
+  },
+  {
+    "id": "tech-typescript",
+    "title": "TypeScript",
+    "content": "TypeScript adds static typing to JavaScript using interfaces, generics, and strong typing, commonly used with Angular and large-scale frontend applications."
+  },
+  {
+    "id": "tech-frontend",
+    "title": "Frontend Frameworks",
+    "content": "Frontend frameworks such as React and Angular use component-based architecture, state management, hooks, and lifecycle methods to build dynamic user interfaces."
+  },
+  {
+    "id": "tech-database",
+    "title": "Databases",
+    "content": "Database technologies include SQL Server, PostgreSQL, and MongoDB, with concepts such as indexing, transactions, query optimization, and data modeling."
+  },
+  {
+    "id": "tech-microservices",
+    "title": "Microservices",
+    "content": "Microservices architecture involves service decomposition, API gateways, circuit breaker pattern, and saga pattern for building resilient distributed systems."
+  },
+  {
+    "id": "tech-cloud-azure",
+    "title": "Cloud (Azure)",
+    "content": "Azure cloud services include App Service, Azure Functions, Azure Storage, Azure Key Vault, and Azure Active Directory for secure and scalable cloud applications."
+  },
+  {
+    "id": "tech-devops",
+    "title": "DevOps",
+    "content": "DevOps practices include Docker containerization, Kubernetes orchestration, CI/CD pipelines, Git version control, and monitoring and logging for reliable deployments."
+  },
+  {
+    "id": "test",
+    "title": "test",
+    "content": "I am a Technical Lead and Senior Software Engineer with over 10 years of experience in building scalable, enterprise-grade applications."
+  }
+]

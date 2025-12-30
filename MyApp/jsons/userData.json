@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Sumit Rawat",
+    "gender": "Male",
+    "city": "New Delhi",
+    "profession": "Full-Stack Developer",
+    "about": "A full-stack developer with a strong background in .NET, microservices, and cloud-based applications.",
+    "skills": [ "C#", ".NET Core", "Microservices", "SQL Server", "Azure" ]
+  },
+  {
+    "name": "Ananya Sharma",
+    "gender": "Female",
+    "city": "Bengaluru",
+    "profession": "Data Analyst",
+    "about": "A data analyst passionate about turning raw data into meaningful business insights using Python and SQL.",
+    "skills": [ "Python", "SQL", "Power BI", "Excel", "Data Visualization" ]
+  },
+  {
+    "name": "Rahul Verma",
+    "gender": "Male",
+    "city": "Pune",
+    "profession": "Backend Engineer",
+    "about": "A backend engineer focused on building scalable REST APIs and working with distributed systems.",
+    "skills": [ "Java", "Spring Boot", "REST API", "Kafka", "Docker" ]
+  },
+  {
+    "name": "Priya Mehta",
+    "gender": "Female",
+    "city": "Ahmedabad",
+    "profession": "UI/UX Designer",
+    "about": "A UI/UX designer who enjoys creating intuitive user experiences and clean visual designs.",
+    "skills": [ "Figma", "Adobe XD", "UI Design", "UX Research", "Prototyping" ]
+  },
+  {
+    "name": "Amit Singh",
+    "gender": "Male",
+    "city": "Lucknow",
+    "profession": "Software Tester",
+    "about": "A software tester with expertise in automation testing, CI/CD pipelines, and quality assurance processes.",
+    "skills": [ "Selenium", "Cypress", "Test Automation", "Jenkins", "CI/CD" ]
+  },
+  {
+    "name": "Neha Kapoor",
+    "gender": "Female",
+    "city": "Mumbai",
+    "profession": "Product Manager",
+    "about": "A product manager experienced in agile methodologies, cross-functional collaboration, and product strategy.",
+    "skills": [ "Product Management", "Agile", "Scrum", "Roadmapping", "Stakeholder Management" ]
+  },
+  {
+    "name": "Vikas Malhotra",
+    "gender": "Male",
+    "city": "Chandigarh",
+    "profession": "DevOps Engineer",
+    "about": "A DevOps engineer specializing in cloud infrastructure, Docker, Kubernetes, and automation.",
+    "skills": [ "Docker", "Kubernetes", "AWS", "Terraform", "CI/CD" ]
+  },
+  {
+    "name": "Ritu Saxena",
+    "gender": "Female",
+    "city": "Jaipur",
+    "profession": "Technical Writer",
+    "about": "A technical writer who simplifies complex software concepts into clear and user-friendly documentation.",
+    "skills": [ "Technical Writing", "API Documentation", "Markdown", "Swagger", "Content Strategy" ]
+  },
+  {
+    "name": "Karan Patel",
+    "gender": "Male",
+    "city": "Surat",
+    "profession": "Frontend Developer",
+    "about": "A frontend developer skilled in React, Angular, and building responsive web applications.",
+    "skills": [ "React", "Angular", "JavaScript", "HTML", "CSS" ]
+  },
+  {
+    "name": "Sneha Iyer",
+    "gender": "Female",
+    "city": "Chennai",
+    "profession": "AI Engineer",
+    "about": "An AI enthusiast exploring machine learning models and intelligent systems for real-world applications.",
+    "skills": [ "Machine Learning", "Python", "TensorFlow", "NLP", "Data Science" ]
+  }
+]

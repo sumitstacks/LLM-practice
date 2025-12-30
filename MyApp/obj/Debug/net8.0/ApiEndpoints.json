@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "MyApp.Controllers.LeavesController",
+    "Method": "Index",
+    "RelativePath": "GetLeaves",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyApp.Controllers.TechController",
+    "Method": "Get",
+    "RelativePath": "Tech",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "EndpointName": "GetTechs"
+  },
+  {
+    "ContainingType": "MyApp.Controllers.UserController",
+    "Method": "Get",
+    "RelativePath": "User",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "EndpointName": "GetUsers"
+  }
+]

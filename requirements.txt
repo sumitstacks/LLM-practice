@@ -1,0 +1,10 @@
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+ollama
+
+fastapi
+uvicorn
+requests
+mcp

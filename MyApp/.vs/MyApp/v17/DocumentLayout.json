@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\controllers\\leavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:controllers\\leavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\jsons\\leavesdata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:jsons\\leavesdata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\models\\employeeleaves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:models\\employeeleaves.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\models\\techtopics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:models\\techtopics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\jsons\\techdata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:jsons\\techdata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\controllers\\techcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:controllers\\techcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\jsons\\userdata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:jsons\\userdata.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|d:\\sumit\\projects\\ai\\test1\\myapp\\myapp.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{0801D94E-C229-463A-8B69-AACBE5B0F08D}|MyApp.csproj|solutionrelative:myapp.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "leavesData.json",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\jsons\\leavesData.json",
+              "RelativeDocumentMoniker": "jsons\\leavesData.json",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\jsons\\leavesData.json",
+              "RelativeToolTip": "jsons\\leavesData.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-26T11:48:39.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeLeaves.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Models\\EmployeeLeaves.cs",
+              "RelativeDocumentMoniker": "Models\\EmployeeLeaves.cs",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Models\\EmployeeLeaves.cs",
+              "RelativeToolTip": "Models\\EmployeeLeaves.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:50:16.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LeavesController.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Controllers\\LeavesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LeavesController.cs",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Controllers\\LeavesController.cs",
+              "RelativeToolTip": "Controllers\\LeavesController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA+wCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:46:58.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:41:42.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAL0UAAAAAAAAAAAAwMgUAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-22T06:21:05.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TechController.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Controllers\\TechController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TechController.cs",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Controllers\\TechController.cs",
+              "RelativeToolTip": "Controllers\\TechController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T11:14:38.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "Models\\UserModel.cs",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Models\\UserModel.cs",
+              "RelativeToolTip": "Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:44:01.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "techData.json",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\jsons\\techData.json",
+              "RelativeDocumentMoniker": "jsons\\techData.json",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\jsons\\techData.json",
+              "RelativeToolTip": "jsons\\techData.json",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAADUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-21T11:17:02.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TechTopics.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Models\\TechTopics.cs",
+              "RelativeDocumentMoniker": "Models\\TechTopics.cs",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Models\\TechTopics.cs",
+              "RelativeToolTip": "Models\\TechTopics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T11:22:37.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MyApp.http",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\MyApp.http",
+              "RelativeDocumentMoniker": "MyApp.http",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\MyApp.http",
+              "RelativeToolTip": "MyApp.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-25T19:15:36.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "userData.json",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\jsons\\userData.json",
+              "RelativeDocumentMoniker": "jsons\\userData.json",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\jsons\\userData.json",
+              "RelativeToolTip": "jsons\\userData.json",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T19:40:58.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Sumit\\projects\\AI\\test1\\MyApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T06:01:24.932Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
